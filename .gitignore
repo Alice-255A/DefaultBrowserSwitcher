@@ -1,0 +1,34 @@
+# Build & deploy outputs
+build-debug/
+build-release/
+dist/
+release-artifacts/
+*.o
+*.a
+*.exe
+*.dll
+*.zip
+*.stash
+Makefile
+Makefile.Debug
+Makefile.Release
+object_script.*
+.qmake.stash
+
+# Personal runtime data & local shortcuts (NEVER commit)
+shortcuts/
+browser-switcher.config.json
+chrome-default.config.json
+chrome-default.state.json
+
+# Legacy local scripts & local agent config
+Set-DefaultChrome.ps1
+ChromeDefault.cmd
+.agent/
+
+# IDE & OS noise
+*.pro.user*
+.vscode/
+.vs/
+Thumbs.db
+Desktop.ini

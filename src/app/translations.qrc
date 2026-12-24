@@ -1,0 +1,10 @@
+<RCC>
+    <qresource prefix="/i18n">
+        <file alias="app_zh_CN.qm">../../translations/app_zh_CN.qm</file>
+        <file alias="app_zh_TW.qm">../../translations/app_zh_TW.qm</file>
+        <file alias="app_ar.qm">../../translations/app_ar.qm</file>
+        <file alias="app_fr.qm">../../translations/app_fr.qm</file>
+        <file alias="app_ru.qm">../../translations/app_ru.qm</file>
+        <file alias="app_es.qm">../../translations/app_es.qm</file>
+    </qresource>
+</RCC>
